@@ -1,6 +1,6 @@
 {
-  "name": "Meine App",
-  "short_name": "Meine App",
+  "name": "Getränkekasse",
+  "short_name": "Getränkekasse",
   "start_url": ".",
   "display": "standalone",
   "background_color": "#ffffff",
